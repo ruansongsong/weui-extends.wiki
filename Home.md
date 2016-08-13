@@ -8,8 +8,8 @@ Welcome to the weui-extends wiki!
 <link rel="stylesheet" type="text/css" href="/static/css/weui-extend.min.css">
 ```
 # 组件列表
-1. [header(webapp顶部导航条)](./header.md)
-2. loginHelp(记住密码、忘记密码)
+1. [header(webapp顶部导航条)](./Header.md)
+2. [loginHelp(记住密码、忘记密码)](./LoginHelp.md)
 3. feed(信息列表)
 4. navBar(顶部以及底部)
 5. personalHeader(个人中心介绍header)
