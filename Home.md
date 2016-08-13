@@ -1,7 +1,7 @@
 Welcome to the weui-extends wiki!
 # 使用方法
 ## 引入weui及weiui-extend
-```
+```html
 <!-- 引入weui -->
 <link rel="stylesheet" type="text/css" href="/static/css/weui.min.css">
 <!-- 引入weui-extend -->
