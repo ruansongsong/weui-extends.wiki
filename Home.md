@@ -3,9 +3,9 @@ Welcome to the weui-extends wiki!
 ## 引入weui及weiui-extend
 ```html
 <!-- 引入weui -->
-<link rel="stylesheet" type="text/css" href="/static/css/weui.min.css">
+<link rel="stylesheet" type="text/css" href="weui.min.css">
 <!-- 引入weui-extend -->
-<link rel="stylesheet" type="text/css" href="/static/css/weui-extend.min.css">
+<link rel="stylesheet" type="text/css" href="weui-extend.min.css">
 ```
 # 组件列表
 1. [header(webapp顶部导航条)](https://github.com/ruansongsong/weui-extends/wiki/Header)
