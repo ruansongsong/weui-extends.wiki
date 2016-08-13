@@ -1,5 +1,5 @@
 # LoginHelp
-# 代码示例
+## 代码示例
 ```html
 <div class="login-help">
 <div class="login-help-left">
@@ -14,6 +14,6 @@
 <a href="#" class="login-help-right">忘记密码</a>
 </div>
 ```
-# 示意图
+## 示意图
 ![login-help](./snapshot/login_help.png)
 ![login-help](./snapshot/login_help_example.png)

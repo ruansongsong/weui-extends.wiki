@@ -1,6 +1,6 @@
 # Header
 `Header`用于webapp的顶部导航。
-# 代码示例
+## 代码示例
 
 ```html
 <!-- header 内容 -->
@@ -15,7 +15,7 @@
 </div>
 ```
 
-# 示意图
+## 示意图
 
 ![header](./snapshot/header.png)
 ![header](./snapshot/header_example.png)
