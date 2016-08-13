@@ -1,5 +1,5 @@
 Welcome to the weui-extends wiki!
-# 快速上手
+# 使用方法
 ## 引入weui及weiui-extend
 ```
 <!-- 引入weui -->
