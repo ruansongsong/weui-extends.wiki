@@ -7,13 +7,13 @@ Welcome to the weui-extends wiki!
 <!-- 引入weui-extend -->
 <link rel="stylesheet" type="text/css" href="weui-extend.min.css">
 ```
-# 组件列表
-1. [header(webapp顶部导航条)](https://github.com/ruansongsong/weui-extends/wiki/Header)
-2. [loginHelp(记住密码、忘记密码)](https://github.com/ruansongsong/weui-extends/wiki/LoginHelp.md)
-3. feed(信息列表)
-4. navBar(顶部以及底部)
-5. personalHeader(个人中心介绍header)
-6. tabbar(带有小红点的tabbar)
-7. timeLine(时间线)
-8. comment(评论)
-9. 待更新
+## 组件列表
+- [Header(webapp顶部导航条)](https://github.com/ruansongsong/weui-extends/wiki/Header)
+- [LoginHelp(记住密码、忘记密码)](https://github.com/ruansongsong/weui-extends/wiki/LoginHelp)
+- [Feed(信息列表)](#)
+- [NavBar(顶部以及底部)](#)
+- [PersonalHeader(个人中心介绍header)](#)
+- [TabBar(带有小红点的tabbar)](#)
+- [TimeLine(时间线)](#)
+- [Comment(评论)](#)
+- [待更新](#)
