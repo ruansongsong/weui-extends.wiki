@@ -14,6 +14,7 @@ Welcome to the weui-extends wiki!
 - [NavBar(顶部以及底部)](https://github.com/ruansongsong/weui-extends/wiki/NavBar)
 - [TimeLine(时间线)](https://github.com/ruansongsong/weui-extends/wiki/TimeLine)
 - [Comment(评论)](https://github.com/ruansongsong/weui-extends/wiki/Comment)
+- [FeedCard](https://github.com/ruansongsong/weui-extends/wiki/FeedCard)
 - [PersonalHeader(个人中心介绍header)](#)
 - [TabBar(带有小红点的tabbar)](#)
 - [待更新](#)
